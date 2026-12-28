@@ -1,0 +1,47 @@
+{
+  "name": "Reelz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Gc3p",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "REELZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Deck"
+    },
+    {
+      "parameter": 7,
+      "label": "Drive"
+    },
+    {
+      "parameter": 4,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 6,
+      "label": "Calib"
+    },
+    {
+      "parameter": 9,
+      "label": "Bias"
+    },
+    {
+      "parameter": 10,
+      "label": "Enhance"
+    }
+  ],
+  "file32": "VST/reelz-arm32.so",
+  "file64": "VST/reelz-arm64.so",
+  "description": "Stereo tape machine: three decks, four calibrations, wow, flutter and hiss.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

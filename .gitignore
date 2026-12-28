@@ -1,0 +1,59 @@
+# Build output: python tools/build_all.py regenerates all of it, including the skin and its previews' source
+build/
+dist/
+release/
+skins/
+
+# Companion plugins in subfolders build the same way
+*/build/
+*/skins/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local source snapshots
+backup/
+
+# Stray Windows device-name file
+NUL
+nul
+
+# Internal working notes (not part of the release)
+docs/DESIGN.md
+docs/PLAN.md
+docs/HANDBOOK-ENTRY.md
+
+# Generated previews that are not shown anywhere (the plain page previews are kept)
+docs/skin-preview/*Q-Link frames*.png
+docs/skin-preview/sdk/
+docs/skin-preview/specimen-states.png
+
+# A second finish, rendered on request (GZ_LOOK)
+tools/chassis/draft_*.png
+
+# Blender backups, preset packs
+*.blend1
+packs/
+
+# Release exclusions
+build*/
+_backup*/
+backup*/
+archive/
+*.log
+*.wav
+# Unused leftovers of earlier skin routes (tools/make_skin.py and render_pedal.py do not read them)
+tools/chassis/box.png
+tools/chassis/deck.json
+tools/chassis/deck_knob_*.png
+tools/chassis/handle_atlas.png
+tools/chassis/pointer.json
+tools/chassis/plate_tape.png
+tools/chassis/print_tape.png
+tools/chassis/transport_*.png
